@@ -1,5 +1,3 @@
-# The Knowledge Elephant
-
 ![The Knowledge Elephant](https://www.theknowledgeelephant.com/images/logos/TKELogo.png)
 
 ## Powerful email marketing tools to help you grow
